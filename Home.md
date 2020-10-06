@@ -29,6 +29,7 @@ Fig 2 Hybrid kubernetes cluster concept
 
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/kubestloz_roadmap_arch_update.jpg)
 
+Fig 3 Information system view
 ### Components
 * Network canavas engine - for drawing production grade network design for the multicloud cluster, it shall generate json files and can be converted hcl for terraform specific configuration file
 * Restful Service for CRUD operation of cluster - output will be converted to hcl for terraform execution
@@ -40,6 +41,7 @@ Fig 2 Hybrid kubernetes cluster concept
 ## Current-state
 
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/automated-network-deployment-3-architecture.svg)
+Fig 4 gcm-aws multicloud cluster creation using terraform
 https://github.com/tech-inducers/kubeStolz
 
 ## Improvement Area
