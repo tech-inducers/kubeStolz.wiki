@@ -13,7 +13,9 @@ Fig 1 KubeStloz frmaework
 
 ## The concept
 It has been designed to provide the view of multicloud or hybrid cloud environment -control-plane/controller can be fully managed by organization specific private cloud or bare-metal kubenetes installation 
+
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/kubestloz_mulicloud-conecpt.jpg)
+
 Fig 2 hybrid kubernetes cluster concept
 
 
