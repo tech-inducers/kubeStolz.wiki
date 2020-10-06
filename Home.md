@@ -30,6 +30,8 @@ Fig 2 Hybrid kubernetes cluster concept
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/kubestloz_roadmap_arch_update.jpg)
 ## Current-state
 
+![](https://github.com/tech-inducers/kubeStolz/blob/master/images/automated-network-deployment-3-architecture.svg)
+
 ## Improvement area
 
 
