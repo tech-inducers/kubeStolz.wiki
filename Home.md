@@ -18,5 +18,17 @@ It has been designed to provide the view of multicloud or hybrid cloud environme
 
 Fig 2 Hybrid kubernetes cluster concept
 
+## Use case(s) that applicable for multicloud hybrid kubenetes cluster
+* Organization is using cloud specific databases 
+* Organization is using cloud virtual machine for specific needs
+* Organization is using cloud specific data-warehouse 
+* cost-effective solution 
+* organization requires to controller the cloud specific virtual machine and specific service under single umbrella - with the help of kubernetes control plane/controller in private cloud/oranization controlled data center
+
+## Road-Map
+
+## current-state
+
+# improvement area
 
 
