@@ -41,7 +41,9 @@ Fig 3 Information system view
 ## Current-state
 
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/automated-network-deployment-3-architecture.svg)
-Fig 4 gcm-aws multicloud cluster creation using terraform
+
+Fig 4 gcp-aws multicloud cluster creation using terraform
+
 https://github.com/tech-inducers/kubeStolz
 
 ## Improvement Area
