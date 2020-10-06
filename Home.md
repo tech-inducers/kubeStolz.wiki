@@ -27,6 +27,8 @@ Fig 2 Hybrid kubernetes cluster concept
 
 ## Road-Map
 
+![](https://github.com/tech-inducers/kubeStolz/blob/master/images/kubestloz_roadmap_arch.jpg)
+
 ## Current-state
 
 ## Improvement area
