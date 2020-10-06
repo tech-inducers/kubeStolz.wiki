@@ -3,7 +3,7 @@
 ## Introduction
 KubeStolz is a open-source multicloud/hybrid /kubernetes cluster fully lifecycle management framework, it has been designed in the view of following layers and can be tailored using organisation specific requirments 
 
-* Infrastructure as a code that include file/object storage selection wiht selection of kubeadm,kubespray and kops
+* Infrastructure as a code that using terraform include file/object storage  selection of cluster creation tool kubeadm,kubespray and kops(only applicable for public cloud infrastructure)
 * Application development and log management using helm chart
 * Management layer that include promethus and grafana as a management dashboard
 * password and security management can be also be integrated and can be stored cloud specific or on-prem secrets and certificates  
@@ -16,7 +16,7 @@ It has been designed to provide the view of multicloud or hybrid cloud environme
 
 ![](https://github.com/tech-inducers/kubeStolz/blob/master/images/kubestloz_mulicloud-conecpt.jpg)
 
-Fig 2 hybrid kubernetes cluster concept
+Fig 2 Hybrid kubernetes cluster concept
 
 
 
