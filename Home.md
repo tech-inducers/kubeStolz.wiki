@@ -1,5 +1,3 @@
-# Welcome to the kubeStolz
-
 ## Introduction
 KubeStolz is a open-source multicloud hybrid kubernetes cluster fully lifecycle management framework, it has been designed in the view of following layers and can be tailored using organisation specific requirments 
 
