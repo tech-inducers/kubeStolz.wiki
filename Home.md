@@ -33,7 +33,7 @@ Fig 2 Hybrid kubernetes cluster concept
 * Network canavas engine - for drawing production grade network design for the multicloud cluster, it shall generate json files and can be converted hcl for terraform specific configuration file
 * Restful Service for CRUD operation of cluster - output will be converted to hcl for terraform execution
 * BMP engine for approval and process specific workflow for network design
-* Teraform to execute user specific kubernetes tool selection -that include kubeadm,kops or kubesray
+* Terraform to execute user specific kubernetes tool selection -that include kubeadm,kops or kubesray
 * Terraform to execute helm specific charts for application development,log and management dashboard
 * Openid/corporate idm integration with netowrk canvas/restful service authentication and authorization
 
